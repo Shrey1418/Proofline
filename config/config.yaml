@@ -1,0 +1,5 @@
+# CIKs are looked up from the SEC ticker file, never typed by hand.
+companies: [TSLA, F, GM, RIVN, APTV, BWA]
+fiscal_years_to_keep: 3
+raw_dir: data/raw
+requests_per_second: 5   # SEC limit is 10
