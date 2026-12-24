@@ -11,8 +11,8 @@ q009,test,numeric,APTV,2025,What were Aptiv's net sales?,,,no
 q010,dev,numeric,APTV,2023,What was Aptiv's operating income?,,,no
 q011,dev,numeric,BWA,2024,What were BorgWarner's net sales?,,,no
 q012,test,numeric,BWA,2023,What were BorgWarner's capital expenditures?,,,no
-q013,dev,text,TSLA,2025,What risks does Tesla describe for battery cell supply?,,,no
-q014,dev,text,TSLA,2024,How many employees did Tesla report?,,,no
+q013,dev,text,TSLA,2025,What risks does Tesla describe for battery cell supply?,"We will need to maintain and significantly grow our access to battery cells, including through the development and manufacture of our own cells, and control our related costs.",,no
+q014,dev,text,TSLA,2024,How many employees did Tesla report?,"If we are unable to attract, hire and retain key employees and qualified personnel, our ability to compete may be harmed.",,no
 q015,test,text,F,2024,What does the Ford Model e segment include?,,,no
 q016,dev,text,F,2025,What risks does Ford describe about recalls and warranty?,,,no
 q017,dev,text,GM,2024,What did GM decide about Cruise robotaxi development?,,,no
