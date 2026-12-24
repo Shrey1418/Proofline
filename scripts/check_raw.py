@@ -71,7 +71,7 @@ for context, record, docs in find_filings(manifest):
     length, problems = inspect(path)
     bad += bool(problems)
     status = "CHECK" if problems else "OK   "
-    dates = {k: v for k, v in record.items() if re.search("year|date|period", k, re.I)}
+    dates = {k: v for k, v in record.items() if re.search("year|date|period", k, re.IGNORECASE)}
     print(f"{status} {ticker} {path.name} chars={length:,} {dates} {', '.join(problems)}")
 
 print()
