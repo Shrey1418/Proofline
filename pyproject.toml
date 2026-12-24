@@ -6,7 +6,9 @@ build-backend = "setuptools.build_meta"
 name = "filings-rag"
 version = "0.1.0"
 requires-python = ">=3.10"
-dependencies = ["requests>=2.31", "PyYAML>=6", "python-dotenv>=1"]
+dependencies = [
+    "numpy",
+    "fastembed","requests>=2.31", "PyYAML>=6", "python-dotenv>=1"]
 
 [project.optional-dependencies]
 dev = ["pytest>=8", "ruff>=0.5"]
