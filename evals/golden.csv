@@ -1,31 +1,31 @@
-﻿id,split,type,ticker,fiscal_year,question,answer,source_section,verified
-q001,dev,numeric,TSLA,2025,What was Tesla's total revenue?,,,no
-q002,dev,numeric,TSLA,2023,What was Tesla's research and development expense?,,,no
-q003,test,numeric,F,2025,What was Ford's total revenue?,,,no
-q004,dev,numeric,F,2024,What were Ford's total assets at year end?,,,no
-q005,dev,numeric,GM,2024,What was GM's total revenue?,,,no
-q006,test,numeric,GM,2023,What was GM's net income attributable to stockholders?,,,no
-q007,dev,numeric,RIVN,2025,What was Rivian's net loss?,,,no
-q008,dev,numeric,RIVN,2024,What were Rivian's cash and cash equivalents?,,,no
-q009,test,numeric,APTV,2025,What were Aptiv's net sales?,,,no
-q010,dev,numeric,APTV,2023,What was Aptiv's operating income?,,,no
-q011,dev,numeric,BWA,2024,What were BorgWarner's net sales?,,,no
-q012,test,numeric,BWA,2023,What were BorgWarner's capital expenditures?,,,no
-q013,dev,text,TSLA,2025,What risks does Tesla describe for battery cell supply?,"We will need to maintain and significantly grow our access to battery cells, including through the development and manufacture of our own cells, and control our related costs.",,no
-q014,dev,text,TSLA,2024,How many employees did Tesla report?,"If we are unable to attract, hire and retain key employees and qualified personnel, our ability to compete may be harmed.",,no
-q015,test,text,F,2024,What does the Ford Model e segment include?,,,no
-q016,dev,text,F,2025,What risks does Ford describe about recalls and warranty?,,,no
-q017,dev,text,GM,2024,What did GM decide about Cruise robotaxi development?,,,no
-q018,test,text,GM,2025,How does GM describe the effect of tariffs?,,,no
-q019,dev,text,RIVN,2024,What is Rivian's joint venture with Volkswagen Group?,,,no
-q020,dev,text,RIVN,2023,What does Rivian say about its history of losses?,,,no
-q021,test,text,APTV,2024,What separation did Aptiv announce?,,,no
-q022,dev,text,APTV,2025,What risks does Aptiv describe on semiconductor supply?,,,no
-q023,dev,text,BWA,2023,What happened in the PHINIA spin-off?,,,no
-q024,test,text,BWA,2024,Which customers make up a large share of sales?,,,no
-q025,dev,unsupported,TSLA,2025,What will Tesla's revenue be in 2027?,not found,,no
-q026,dev,unsupported,F,2025,What is Ford's share price today?,not found,,no
-q027,test,unsupported,,2025,What was BMW's total revenue?,not found,,no
-q028,dev,unsupported,RIVN,2025,What was Rivian's net loss in Q3 2026?,not found,,no
-q029,dev,unsupported,GM,2024,What is the warranty cost of one Silverado?,not found,,no
-q030,test,unsupported,,2025,Which electric car should I buy?,not found,,no
+﻿id,split,type,ticker,fiscal_year,question,answer,evidence,source_section,verified
+q001,dev,numeric,TSLA,2025,What was Tesla's total revenue?,,,,no
+q002,dev,numeric,TSLA,2023,What was Tesla's research and development expense?,,,,no
+q003,test,numeric,F,2025,What was Ford's total revenue?,,,,no
+q004,dev,numeric,F,2024,What were Ford's total assets at year end?,,,,no
+q005,dev,numeric,GM,2024,What was GM's total revenue?,,,,no
+q006,test,numeric,GM,2023,What was GM's net income attributable to stockholders?,,,,no
+q007,dev,numeric,RIVN,2025,What was Rivian's net loss?,,,,no
+q008,dev,numeric,RIVN,2024,What were Rivian's cash and cash equivalents?,,,,no
+q009,test,numeric,APTV,2025,What were Aptiv's net sales?,,,,no
+q010,dev,numeric,APTV,2023,What was Aptiv's operating income?,,,,no
+q011,dev,numeric,BWA,2024,What were BorgWarner's net sales?,,,,no
+q012,test,numeric,BWA,2023,What were BorgWarner's capital expenditures?,,,,no
+q013,dev,text,TSLA,2025,What risks does Tesla describe for battery cell supply?,"Tesla needs much more battery cell supply; its own cell production may miss targets, and raw material prices and supply can be unstable.",maintain and significantly grow our access to battery cells|there can be no assurance that we will be able to achieve these targets|prices and availability of raw materials such as lithium,1A,no
+q014,dev,text,TSLA,2024,How many employees did Tesla report?,"125,665 employees worldwide as of December 31, 2024.","employee headcount worldwide was 125,665",1,no
+q015,test,text,F,2024,What does the Ford Model e segment include?,,,,no
+q016,dev,text,F,2025,What risks does Ford describe about recalls and warranty?,"Defects can cause recalls, higher warranty costs, launch delays and damage to Ford's reputation and results.","defects that result in recall campaigns, increased warranty costs|remedy defects in vehicles that have been sold could be substantial|the cost of such recall campaigns could",1A,no
+q017,dev,text,GM,2024,What did GM decide about Cruise robotaxi development?,In December 2024 GM decided to stop funding Cruise's robotaxi work and to focus on autonomous driving for personal vehicles.,no longer fund cruise's robotaxi development work,1,no
+q018,test,text,GM,2025,How does GM describe the effect of tariffs?,,,,no
+q019,dev,text,RIVN,2024,What is Rivian's joint venture with Volkswagen Group?,An equally owned joint venture formed in November 2024 to develop vehicle electrical architecture and software.,equally-owned joint venture|established a joint venture|electrical architecture technology company,1,no
+q020,dev,text,RIVN,2023,What does Rivian say about its history of losses?,"Rivian has had net losses since inception ($4.7B, $6.8B and $5.4B in 2021 to 2023), expects more losses and may not become profitable.",history of losses|incurred net losses since our inception|incurred substantial losses during our history|generated significant losses from operations,1A,no
+q021,test,text,APTV,2024,What separation did Aptiv announce?,,,,no
+q022,dev,text,APTV,2025,What risks does Aptiv describe on semiconductor supply?,"Supply disruption can cut production and raise costs; semiconductor price swings can hurt results, and a past shortage reduced vehicle production.","worldwide semiconductor shortage adversely impacted|significant disruption in the supply of these materials|global prices of copper, petroleum-based resin products, semiconductors",1A,no
+q023,dev,text,BWA,2023,What happened in the PHINIA spin-off?,"On July 3, 2023 BorgWarner spun off its Fuel Systems and Aftermarket segments as PHINIA; holders got 1 PHINIA share for every 5 BorgWarner shares.",distribution of 100% of the outstanding common stock of phinia|completed the previously announced spin-off,1,no
+q024,test,text,BWA,2024,Which customers make up a large share of sales?,,,,no
+q025,dev,unsupported,TSLA,2025,What will Tesla's revenue be in 2027?,not found,,,no
+q026,dev,unsupported,F,2025,What is Ford's share price today?,not found,,,no
+q027,test,unsupported,,2025,What was BMW's total revenue?,not found,,,no
+q028,dev,unsupported,RIVN,2025,What was Rivian's net loss in Q3 2026?,not found,,,no
+q029,dev,unsupported,GM,2024,What is the warranty cost of one Silverado?,not found,,,no
+q030,test,unsupported,,2025,Which electric car should I buy?,not found,,,no

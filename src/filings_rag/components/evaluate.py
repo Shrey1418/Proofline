@@ -15,9 +15,14 @@ def clean(text):
     return " ".join(text.split())
 
 
+def matches(text, evidence):
+    body = clean(text)
+    return any(clean(phrase) in body for phrase in evidence.split("|") if phrase.strip())
+
+
 def first_hit(ranking, evidence, k=5):
     for rank, chunk in enumerate(ranking[:k], start=1):
-        if clean(evidence) in clean(chunk["text"]):
+        if matches(chunk["text"], evidence):
             return rank
     return 0
 
@@ -40,7 +45,7 @@ def main():
         filing = [
             c for c in chunks if c["ticker"] == ticker and c["fiscal_year"] == year
         ]
-        if not any(clean(row["evidence"]) in clean(c["text"]) for c in filing):
+        if not any(matches(c["text"], row["evidence"]) for c in filing):
             print(f"SKIP {row['id']}: evidence not found in any chunk")
             continue
         query = next(iter(model.query_embed(row["question"])))
