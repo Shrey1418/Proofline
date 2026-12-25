@@ -13,7 +13,7 @@ from filings_rag.components.router import route
         ("What was BMW's total revenue?", "", 2025, ("not_found", None)),
         ("What was BMW's total revenue?", "TSLA", 2025, ("not_found", None)),
         ("Which customers make up a large share of sales?", "BWA", 2024, ("text", None))
-        ("Why did Ford's revenue change?", "F", 2025, ("text", None)),,
+        ("Why did Ford's revenue change?", "F", 2025, ("text", None)),
     ],
 )
 def test_route(question, ticker, year, expected):
