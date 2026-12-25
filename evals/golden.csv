@@ -1,15 +1,15 @@
 ﻿id,split,type,ticker,fiscal_year,question,answer,evidence,source_section,verified
-q001,dev,numeric,TSLA,2025,What was Tesla's total revenue?,,,,no
-q002,dev,numeric,TSLA,2023,What was Tesla's research and development expense?,,,,no
+q001,dev,numeric,TSLA,2025,What was Tesla's total revenue?,94827000000,,,no
+q002,dev,numeric,TSLA,2023,What was Tesla's research and development expense?,3969000000,,,no
 q003,test,numeric,F,2025,What was Ford's total revenue?,,,,no
-q004,dev,numeric,F,2024,What were Ford's total assets at year end?,,,,no
-q005,dev,numeric,GM,2024,What was GM's total revenue?,,,,no
+q004,dev,numeric,F,2024,What were Ford's total assets at year end?,285196000000,,,no
+q005,dev,numeric,GM,2024,What was GM's total revenue?,187442000000,,,no
 q006,test,numeric,GM,2023,What was GM's net income attributable to stockholders?,,,,no
-q007,dev,numeric,RIVN,2025,What was Rivian's net loss?,,,,no
-q008,dev,numeric,RIVN,2024,What were Rivian's cash and cash equivalents?,,,,no
+q007,dev,numeric,RIVN,2025,What was Rivian's net loss?,-3626000000,,,no
+q008,dev,numeric,RIVN,2024,What were Rivian's cash and cash equivalents?,5294000000,,,no
 q009,test,numeric,APTV,2025,What were Aptiv's net sales?,,,,no
-q010,dev,numeric,APTV,2023,What was Aptiv's operating income?,,,,no
-q011,dev,numeric,BWA,2024,What were BorgWarner's net sales?,,,,no
+q010,dev,numeric,APTV,2023,What was Aptiv's operating income?,1559000000,,,no
+q011,dev,numeric,BWA,2024,What were BorgWarner's net sales?,14086000000,,,no
 q012,test,numeric,BWA,2023,What were BorgWarner's capital expenditures?,,,,no
 q013,dev,text,TSLA,2025,What risks does Tesla describe for battery cell supply?,"Tesla needs much more battery cell supply; its own cell production may miss targets, and raw material prices and supply can be unstable.",maintain and significantly grow our access to battery cells|there can be no assurance that we will be able to achieve these targets|prices and availability of raw materials such as lithium,1A,no
 q014,dev,text,TSLA,2024,How many employees did Tesla report?,"125,665 employees worldwide as of December 31, 2024.","employee headcount worldwide was 125,665",1,no

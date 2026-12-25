@@ -20,3 +20,14 @@ A hit means a passage containing an evidence phrase is in the top 5.
 | Vector | 0.75 | 0.56 |
 | BM25 | 0.62 | 0.38 |
 | Hybrid | 0.88 | 0.68 |
+
+
+## Numeric results (dev, n=8)
+
+Answers come from SEC XBRL data. A match must be within 500,000 USD of the value read from the filing.
+
+| Metric | Score |
+|---|---|
+| Numeric accuracy | 1.00 |
+
+Limit: the router covers 8 metrics, and test rows have not been run.

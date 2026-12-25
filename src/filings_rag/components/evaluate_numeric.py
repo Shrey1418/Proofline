@@ -24,7 +24,7 @@ def main():
         kind, metric = route(row["question"], ticker, year)
         result = answer_numeric(metric, ticker, year) if kind == "numeric" else None
         got = result["value"] if result else None
-        ok = got is not None and math.isclose(got, float(row["answer"]), rel_tol=0.001)
+        ok = got is not None and math.isclose(got, float(row["answer"]), rel_tol=0, abs_tol=500_000)
         correct += ok
         tag = result["tag"] if result else "-"
         status = "OK" if ok else "WRONG"
