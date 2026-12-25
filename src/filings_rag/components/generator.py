@@ -20,9 +20,17 @@ If they do not contain the answer, reply with "not found".
 Reply as JSON: {"answer": "...", "citations": ["passage id", ...]}"""
 
 
+from functools import lru_cache  # put with the imports at the top
+
+
+@lru_cache(maxsize=1)
+def resources():
+    return load_chunks(), np.load(VECTORS), load_model()
+
+
 def retrieve(question, ticker, year, k=5):
-    chunks, vectors = load_chunks(), np.load(VECTORS)
-    query = next(iter(load_model().query_embed(question)))
+    chunks, vectors, model = resources()
+    query = next(iter(model.query_embed(question)))
     query = query / np.linalg.norm(query)
     filing = [c for c in chunks if c["ticker"] == ticker and c["fiscal_year"] == year]
     by_vector = vector_rank(query, vectors, chunks, ticker, year)

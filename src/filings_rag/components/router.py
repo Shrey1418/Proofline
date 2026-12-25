@@ -21,6 +21,7 @@ PATTERNS = {
     "revenue": r"revenue|net sales",
 }
 
+EXPLAIN = r"\brisks?\b|\bwhy\b|\bdescribe|\bexplain|\bhow (does|do|did)\b"
 
 def find_metric(question):
     text = question.lower()
@@ -34,7 +35,7 @@ def route(question, ticker, year):
     if ticker not in NAMES:
         return "not_found", None
     metric = find_metric(question)
-    if metric is None:
+    if metric is None or re.search(EXPLAIN, question.lower()):
         return "text", None
     text = question.lower()
     other_year = any(int(found) != year for found in re.findall(r"\b20\d\d\b", text))
