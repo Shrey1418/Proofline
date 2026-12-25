@@ -9,3 +9,14 @@
 - Latency: median seconds per question
 
 Rule: tune on dev only. Run test only for final results.
+
+
+## Retrieval results (dev text, n=8)
+
+A hit means a passage containing an evidence phrase is in the top 5.
+
+| Method | recall@5 | MRR@5 |
+|---|---|---|
+| Vector | 0.75 | 0.56 |
+| BM25 | 0.62 | 0.38 |
+| Hybrid | 0.88 | 0.68 |
