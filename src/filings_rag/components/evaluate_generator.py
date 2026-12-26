@@ -1,10 +1,10 @@
 import csv
 import json
+import os
 import statistics
 import sys
 import time
 from pathlib import Path
-import os
 
 import requests
 
