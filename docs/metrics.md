@@ -38,3 +38,17 @@ Text answers are correct only if they contain the key facts of the gold answer a
 | Median latency | text 3.10 s, numeric 0.08 s |
 
 Limits: small dev set; gold answers and review were AI-assisted.
+
+
+## Retrieval ablations (dev text, n=17)
+
+| Config | recall@5 | recall@10 | MRR@5 |
+|---|---|---|---|
+| hybrid-600 | 0.59 | 0.82 | 0.47 |
+| hybrid-1200 | 0.82 | 1.00 | 0.67 |
+| vector-1200 | 0.76 | 0.94 | 0.54 |
+| bm25-1200 | 0.76 | 0.88 | 0.49 |
+| hybrid+rerank-1200 | 0.71 | 0.94 | 0.63 |
+| hybrid-1800 | 0.88 | 1.00 | 0.74 |
+
+Kept hybrid-1200: hybrid-1800 gains only one question, below the two-question threshold.
