@@ -24,12 +24,17 @@ A hit means a passage containing an evidence phrase is in the top 5.
 Numeric accuracy (dev, n=15): 1.00
 
 
-## Numeric results (dev, n=8)
+## Generator results (dev, gemini-3.5-flash-lite)
 
-Answers come from SEC XBRL data. A match must be within 500,000 USD of the value read from the filing.
+Text answers are correct only if they contain the key facts of the gold answer and nothing wrong.
 
 | Metric | Score |
 |---|---|
-| Numeric accuracy | 1.00 |
+| Answer correctness (text) | 0.65 (11/17) |
+| Numeric accuracy | 1.00 (15/15) |
+| Citation support | 0.94 (16/17) |
+| Abstention recall | 1.00 (8/8) |
+| False abstention rate | 0.00 (0/32) |
+| Median latency | text 3.10 s, numeric 0.08 s |
 
-Limit: the router covers 8 metrics, and test rows have not been run.
+Limits: small dev set; gold answers and review were AI-assisted.
