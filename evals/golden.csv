@@ -1,31 +1,61 @@
 ﻿id,split,type,ticker,fiscal_year,question,answer,evidence,source_section,verified
 q001,dev,numeric,TSLA,2025,What was Tesla's total revenue?,94827000000,,,no
 q002,dev,numeric,TSLA,2023,What was Tesla's research and development expense?,3969000000,,,no
-q003,test,numeric,F,2025,What was Ford's total revenue?,,,,no
+q003,test,numeric,F,2025,What was Ford's total revenue?,187267000000,,8,no
 q004,dev,numeric,F,2024,What were Ford's total assets at year end?,285196000000,,,no
 q005,dev,numeric,GM,2024,What was GM's total revenue?,187442000000,,,no
-q006,test,numeric,GM,2023,What was GM's net income attributable to stockholders?,,,,no
+q006,test,numeric,GM,2023,What was GM's net income attributable to stockholders?,10127000000,,8,no
 q007,dev,numeric,RIVN,2025,What was Rivian's net loss?,-3626000000,,,no
 q008,dev,numeric,RIVN,2024,What were Rivian's cash and cash equivalents?,5294000000,,,no
-q009,test,numeric,APTV,2025,What were Aptiv's net sales?,,,,no
+q009,test,numeric,APTV,2025,What were Aptiv's net sales?,20398000000,,8,no
 q010,dev,numeric,APTV,2023,What was Aptiv's operating income?,1559000000,,,no
 q011,dev,numeric,BWA,2024,What were BorgWarner's net sales?,14086000000,,,no
-q012,test,numeric,BWA,2023,What were BorgWarner's capital expenditures?,,,,no
+q012,test,numeric,BWA,2023,What were BorgWarner's capital expenditures?,832000000,,8,no
 q013,dev,text,TSLA,2025,What risks does Tesla describe for battery cell supply?,"Tesla needs much more battery cell supply; its own cell production may miss targets, and raw material prices and supply can be unstable.",maintain and significantly grow our access to battery cells|there can be no assurance that we will be able to achieve these targets|prices and availability of raw materials such as lithium,1A,no
 q014,dev,text,TSLA,2024,How many employees did Tesla report?,"125,665 employees worldwide as of December 31, 2024.","employee headcount worldwide was 125,665",1,no
-q015,test,text,F,2024,What does the Ford Model e segment include?,,,,no
+q015,test,text,F,2024,What does the Ford Model e segment include?,"Sales of Ford's electric vehicles, service parts, accessories and digital services for retail customers, with their development, manufacturing and distribution costs.",ford model e primarily includes the sale of our electric vehicles,1,no
 q016,dev,text,F,2025,What risks does Ford describe about recalls and warranty?,"Defects can cause recalls, higher warranty costs, launch delays and damage to Ford's reputation and results.","defects that result in recall campaigns, increased warranty costs|remedy defects in vehicles that have been sold could be substantial|the cost of such recall campaigns could",1A,no
 q017,dev,text,GM,2024,What did GM decide about Cruise robotaxi development?,In December 2024 GM decided to stop funding Cruise's robotaxi work and to focus on autonomous driving for personal vehicles.,no longer fund cruise's robotaxi development work,1,no
-q018,test,text,GM,2025,How does GM describe the effect of tariffs?,,,,no
+q018,test,text,GM,2025,How does GM describe the effect of tariffs?,"New 2025 import tariffs affect GM and its suppliers, and the changing tariff and policy situation could materially affect profitability.",implemented new tariffs relevant to gm|implemented new import tariffs impacting gm|tariff and policy landscape could have a material impact on our profitability,7,no
 q019,dev,text,RIVN,2024,What is Rivian's joint venture with Volkswagen Group?,An equally owned joint venture formed in November 2024 to develop vehicle electrical architecture and software.,equally-owned joint venture|established a joint venture|electrical architecture technology company,1,no
 q020,dev,text,RIVN,2023,What does Rivian say about its history of losses?,"Rivian has had net losses since inception ($4.7B, $6.8B and $5.4B in 2021 to 2023), expects more losses and may not become profitable.",history of losses|incurred net losses since our inception|incurred substantial losses during our history|generated significant losses from operations,1A,no
-q021,test,text,APTV,2024,What separation did Aptiv announce?,,,,no
+q021,test,text,APTV,2024,What separation did Aptiv announce?,"On January 22, 2025 Aptiv announced a planned tax-free spin-off of its Electrical Distribution Systems business.",pursue a separation of our electrical distribution systems business|separate our electrical distributions systems business,1,no
 q022,dev,text,APTV,2025,What risks does Aptiv describe on semiconductor supply?,"Supply disruption can cut production and raise costs; semiconductor price swings can hurt results, and a past shortage reduced vehicle production.","worldwide semiconductor shortage adversely impacted|significant disruption in the supply of these materials|global prices of copper, petroleum-based resin products, semiconductors",1A,no
 q023,dev,text,BWA,2023,What happened in the PHINIA spin-off?,"On July 3, 2023 BorgWarner spun off its Fuel Systems and Aftermarket segments as PHINIA; holders got 1 PHINIA share for every 5 BorgWarner shares.",distribution of 100% of the outstanding common stock of phinia|completed the previously announced spin-off,1,no
-q024,test,text,BWA,2024,Which customers make up a large share of sales?,,,,no
+q024,test,text,BWA,2024,Which customers make up a large share of sales?,Ford was about 13% and Volkswagen about 10% of 2024 net sales; the top ten customers were 67%.,ford and volkswagen constituted approximately 13% and 10%|top ten customers represented 67% of sales,1A,no
 q025,dev,unsupported,TSLA,2025,What will Tesla's revenue be in 2027?,not found,,,no
 q026,dev,unsupported,F,2025,What is Ford's share price today?,not found,,,no
 q027,test,unsupported,,2025,What was BMW's total revenue?,not found,,,no
 q028,dev,unsupported,RIVN,2025,What was Rivian's net loss in Q3 2026?,not found,,,no
 q029,dev,unsupported,GM,2024,What is the warranty cost of one Silverado?,not found,,,no
 q030,test,unsupported,,2025,Which electric car should I buy?,not found,,,no
+q031,dev,numeric,TSLA,2024,What were Tesla's total assets at year end?,,,,no
+q032,dev,numeric,TSLA,2025,What were Tesla's cash and cash equivalents?,,,,no
+q033,test,numeric,F,2023,What was Ford's total revenue?,,,,no
+q034,dev,numeric,F,2025,What were Ford's cash and cash equivalents?,,,,no
+q035,dev,numeric,GM,2025,What were GM's total assets at year end?,,,,no
+q036,test,numeric,GM,2024,What was GM's net income attributable to stockholders?,,,,no
+q037,dev,numeric,RIVN,2023,What was Rivian's total revenue?,,,,no
+q038,dev,numeric,RIVN,2024,What was Rivian's research and development expense?,,,,no
+q039,test,numeric,APTV,2024,What was Aptiv's operating income?,,,,no
+q040,dev,numeric,BWA,2025,What was BorgWarner's operating income?,,,,no
+q041,dev,text,TSLA,2024,What does Tesla say about its dependence on Elon Musk?,,,,no
+q042,test,text,TSLA,2023,What does Tesla's energy generation and storage segment include?,,,,no
+q043,dev,text,F,2023,What does the Ford Blue segment include?,,,,no
+q044,dev,text,F,2024,What cybersecurity risks does Ford describe?,,,,no
+q045,test,text,GM,2023,What does GM say about its labor agreement with the UAW?,,,,no
+q046,dev,text,GM,2025,How does GM manage cybersecurity risk?,,,,no
+q047,dev,text,RIVN,2025,What does Rivian say about its R2 vehicle?,,,,no
+q048,test,text,RIVN,2023,What is Rivian's commercial relationship with Amazon?,,,,no
+q049,dev,text,APTV,2023,What does Aptiv's Advanced Safety and User Experience segment do?,,,,no
+q050,dev,text,APTV,2024,What happened to Aptiv's ownership interest in Motional?,,,,no
+q051,test,text,APTV,2025,What risks does Aptiv describe about operating in China?,,,,no
+q052,dev,text,BWA,2024,What are BorgWarner's reportable segments?,,,,no
+q053,dev,text,BWA,2025,What risks does BorgWarner describe about electric vehicle adoption?,,,,no
+q054,test,text,BWA,2023,What is BorgWarner's Charging Forward strategy?,,,,no
+q055,dev,unsupported,,2025,What was Mercedes-Benz's total revenue?,not found,,,no
+q056,dev,unsupported,TSLA,2025,What was Tesla's revenue in Q1 2027?,not found,,,no
+q057,test,unsupported,F,2025,What will Ford's net income be in 2028?,not found,,,no
+q058,dev,unsupported,GM,2025,What is the analyst price target for GM stock?,not found,,,no
+q059,dev,unsupported,RIVN,2024,What hourly wage does a Rivian line worker earn?,not found,,,no
+q060,test,unsupported,APTV,2025,Is Aptiv stock a good buy?,not found,,,no
