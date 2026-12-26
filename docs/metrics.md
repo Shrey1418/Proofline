@@ -11,15 +11,17 @@
 Rule: tune on dev only. Run test only for final results.
 
 
-## Retrieval results (dev text, n=8)
+## Retrieval results (dev text, n=17)
 
 A hit means a passage containing an evidence phrase is in the top 5.
 
 | Method | recall@5 | MRR@5 |
 |---|---|---|
-| Vector | 0.75 | 0.56 |
-| BM25 | 0.62 | 0.38 |
-| Hybrid | 0.88 | 0.68 |
+| Vector | 0.76 | 0.54 |
+| BM25 | 0.76 | 0.49 |
+| Hybrid | 0.82 | 0.67 |
+
+Numeric accuracy (dev, n=15): 1.00
 
 
 ## Numeric results (dev, n=8)
