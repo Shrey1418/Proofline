@@ -52,3 +52,17 @@ Limits: small dev set; gold answers and review were AI-assisted.
 | hybrid-1800 | 0.88 | 1.00 | 0.74 |
 
 Kept hybrid-1200: hybrid-1800 gains only one question, below the two-question threshold.
+
+
+## Generator: 5 vs 10 passages (dev)
+
+| Metric | 5 passages | 10 passages |
+|---|---|---|
+| Answer correctness (text) | 11/17 | 14/17 |
+| Numeric accuracy | 15/15 | 15/15 |
+| Citation support | 16/17 | 17/17 |
+| Abstention recall | 8/8 | 8/8 |
+| False abstention rate | 0/32 | 0/32 |
+| Median latency (text) | 3.10 s | 4.19 s |
+
+Chose 10 passages. Chosen on dev, so test results may be lower.

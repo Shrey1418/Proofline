@@ -4,13 +4,16 @@ import statistics
 import sys
 import time
 from pathlib import Path
+import os
 
 import requests
 
 from filings_rag.components.evaluate import GOLDEN, matches
 from filings_rag.components.generator import MODEL, ask, resources
 
-RESULTS = Path("evals/results/generator_dev.jsonl")
+TOP_K = int(os.getenv("TOP_K", "10"))
+SUFFIX = "" if TOP_K == 5 else f"_k{TOP_K}"
+RESULTS = Path(f"evals/results/generator_dev{SUFFIX}.jsonl")
 
 
 def auto_score(row, answer):
@@ -52,7 +55,7 @@ def run():
             continue
         start = time.perf_counter()
         try:
-            reply = ask(row["question"], row["ticker"], int(row["fiscal_year"]))
+            reply = ask(row["question"], row["ticker"], int(row["fiscal_year"]), TOP_K)
         except requests.RequestException as error:
             print(f"STOPPED at {row['id']}: {error}")
             return

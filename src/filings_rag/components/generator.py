@@ -71,7 +71,7 @@ def call_llm(prompt, key, session=requests, tries=4):
     return "".join(p.get("text", "") for p in parts if not p.get("thought"))
 
 
-def ask(question, ticker, year):
+def ask(question, ticker, year, k = 10):
     kind, metric = route(question, ticker, year)
     if kind == "not_found":
         return NOT_FOUND
@@ -85,7 +85,7 @@ def ask(question, ticker, year):
     key = os.getenv("GEMINI_API_KEY")
     if not key:
         raise SystemExit("Set GEMINI_API_KEY in .env")
-    passages = retrieve(question, ticker, year)
+    passages = retrieve(question, ticker, year, k)
     return parse_reply(call_llm(build_prompt(question, ticker, year, passages), key), passages)
 
 
