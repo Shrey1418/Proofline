@@ -1,7 +1,8 @@
 # Proofline
 
 Ask questions about the 10-K filings of six automotive companies and get answers with
-proof. Live demo: LIVE_LINK
+proof. 
+Live demo: https://proofline-4pjby6arafz83me9sxjltk.streamlit.app/
 
 ## How it works
 - Number questions are answered from SEC XBRL data, not by a language model.
