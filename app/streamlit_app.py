@@ -1,11 +1,13 @@
 import html
 import os
+from pathlib import Path
 
 import requests
 import streamlit as st
 
 from filings_rag.components.generator import ask, resources
 
+ASSETS = Path(__file__).parent / "assets"
 REPO_URL = "https://github.com/Shrey1418/Proofline"
 YEARS = [2025, 2024, 2023]
 COMPANIES = {
@@ -35,60 +37,8 @@ THEMES = {
         "warn": "#B45309", "warn-bg": "rgba(217,119,6,0.14)",
     },
 }
-CSS = """
-.stApp {background: var(--bg);}
-.block-container {padding-top: 1.2rem; max-width: 980px;}
-#MainMenu, footer, header {visibility: hidden;}
-.brand {font-size: 1.9rem; font-weight: 800; color: var(--text);}
-.brand span {color: var(--accent);}
-.tagline {color: var(--muted);}
-.q {font-weight: 700; color: var(--text); margin-bottom: 6px; font-size: 0.95rem;}
-.q span {display: inline-block; width: 22px; height: 22px; line-height: 22px; text-align: center;
-  border-radius: 50%; background: var(--accent); color: var(--on-accent); font-size: 0.78rem;
-  margin-right: 8px;}
-.card {background: var(--card); border: 1px solid var(--border); border-radius: 16px;
-  padding: 16px 18px; color: var(--soft); line-height: 1.6; margin: 8px 0;}
-.big {font-size: 2.2rem; font-weight: 800; color: var(--accent);}
-.badge {display: inline-block; font-size: 0.74rem; padding: 3px 9px; border-radius: 99px;
-  margin-bottom: 8px; font-weight: 600;}
-.badge.good {background: var(--good-bg); color: var(--good);}
-.badge.warn {background: var(--warn-bg); color: var(--warn);}
-.stats {display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px;}
-.stat {background: var(--card); border: 1px solid var(--border); border-radius: 14px;
-  padding: 14px 18px;}
-.stat small {color: var(--muted); text-transform: uppercase;}
-.stat b {display: block; font-size: 1.5rem; color: var(--text);}
-table.t {width: 100%; border-collapse: collapse; color: var(--text); font-size: 0.9rem;}
-table.t th, table.t td {text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--border);}
-.foot {color: var(--muted); font-size: 0.82rem; margin-top: 24px; padding-top: 12px;
-  border-top: 1px solid var(--border);}
-.foot a {color: var(--accent);}
-.stButton > button {border-radius: 999px; border: 1px solid var(--accent);
-  background: transparent; color: var(--accent); font-weight: 600;}
-.stButton > button:hover {background: var(--accent); color: var(--on-accent);}
-.stButton > button p {color: inherit !important;}
-[data-testid="stDialog"] > div {background: var(--card) !important;}
-[data-testid="stDialog"] [role="dialog"] * {color: var(--text) !important;}
-"""
-LIGHT_FIXES = """
-[data-testid="stAppViewContainer"] {background: var(--bg) !important; color: var(--text);}
-[data-testid="stMarkdownContainer"] p, [data-testid="stMarkdownContainer"] li,
-[data-testid="stWidgetLabel"] p {color: var(--text);}
-[data-testid="stCaptionContainer"] * {color: var(--muted) !important;}
-[data-baseweb="select"] > div, [data-baseweb="input"], [data-baseweb="base-input"], input {
-  background: var(--card) !important; color: var(--text) !important;}
-[data-baseweb="select"] * {color: var(--text) !important;}
-[data-testid="stSelectbox"] button, [data-testid="stSelectbox"] button * {
-  background: var(--card) !important; color: var(--text) !important;}
-ul[role="listbox"], [data-baseweb="popover"] {background: var(--card) !important;}
-ul[role="listbox"] li {color: var(--text) !important;}
-[data-testid="stExpander"] details {background: var(--card) !important;}
-[data-testid="stExpander"] summary, [data-testid="stExpander"] summary * {
-  color: var(--text) !important;}
-[data-testid="stText"] {color: var(--text) !important;}
-button[data-baseweb="tab"] p {color: var(--muted) !important;}
-button[data-baseweb="tab"][aria-selected="true"] p {color: var(--accent) !important;}
-"""
+CSS = (ASSETS / "style.css").read_text(encoding="utf-8")
+LIGHT_FIXES = (ASSETS / "light.css").read_text(encoding="utf-8")
 
 st.set_page_config(page_title="Proofline", page_icon="\U0001F50E")
 

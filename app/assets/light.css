@@ -1,0 +1,17 @@
+[data-testid="stAppViewContainer"] {background: var(--bg) !important; color: var(--text);}
+[data-testid="stMarkdownContainer"] p, [data-testid="stMarkdownContainer"] li,
+[data-testid="stWidgetLabel"] p {color: var(--text);}
+[data-testid="stCaptionContainer"] * {color: var(--muted) !important;}
+[data-baseweb="select"] > div, [data-baseweb="input"], [data-baseweb="base-input"], input {
+  background: var(--card) !important; color: var(--text) !important;}
+[data-baseweb="select"] * {color: var(--text) !important;}
+[data-testid="stSelectbox"] button, [data-testid="stSelectbox"] button * {
+  background: var(--card) !important; color: var(--text) !important;}
+ul[role="listbox"], [data-baseweb="popover"] {background: var(--card) !important;}
+ul[role="listbox"] li {color: var(--text) !important;}
+[data-testid="stExpander"] details {background: var(--card) !important;}
+[data-testid="stExpander"] summary, [data-testid="stExpander"] summary * {
+  color: var(--text) !important;}
+[data-testid="stText"] {color: var(--text) !important;}
+button[data-baseweb="tab"] p {color: var(--muted) !important;}
+button[data-baseweb="tab"][aria-selected="true"] p {color: var(--accent) !important;}

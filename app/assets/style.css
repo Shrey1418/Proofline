@@ -1,0 +1,33 @@
+.stApp {background: var(--bg);}
+.block-container {padding-top: 1.2rem; max-width: 980px;}
+#MainMenu, footer, header {visibility: hidden;}
+.brand {font-size: 1.9rem; font-weight: 800; color: var(--text);}
+.brand span {color: var(--accent);}
+.tagline {color: var(--muted);}
+.q {font-weight: 700; color: var(--text); margin-bottom: 6px; font-size: 0.95rem;}
+.q span {display: inline-block; width: 22px; height: 22px; line-height: 22px; text-align: center;
+  border-radius: 50%; background: var(--accent); color: var(--on-accent); font-size: 0.78rem;
+  margin-right: 8px;}
+.card {background: var(--card); border: 1px solid var(--border); border-radius: 16px;
+  padding: 16px 18px; color: var(--soft); line-height: 1.6; margin: 8px 0;}
+.big {font-size: 2.2rem; font-weight: 800; color: var(--accent);}
+.badge {display: inline-block; font-size: 0.74rem; padding: 3px 9px; border-radius: 99px;
+  margin-bottom: 8px; font-weight: 600;}
+.badge.good {background: var(--good-bg); color: var(--good);}
+.badge.warn {background: var(--warn-bg); color: var(--warn);}
+.stats {display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px;}
+.stat {background: var(--card); border: 1px solid var(--border); border-radius: 14px;
+  padding: 14px 18px;}
+.stat small {color: var(--muted); text-transform: uppercase;}
+.stat b {display: block; font-size: 1.5rem; color: var(--text);}
+table.t {width: 100%; border-collapse: collapse; color: var(--text); font-size: 0.9rem;}
+table.t th, table.t td {text-align: left; padding: 8px 12px; border-bottom: 1px solid var(--border);}
+.foot {color: var(--muted); font-size: 0.82rem; margin-top: 24px; padding-top: 12px;
+  border-top: 1px solid var(--border);}
+.foot a {color: var(--accent);}
+.stButton > button {border-radius: 999px; border: 1px solid var(--accent);
+  background: transparent; color: var(--accent); font-weight: 600;}
+.stButton > button:hover {background: var(--accent); color: var(--on-accent);}
+.stButton > button p {color: inherit !important;}
+[data-testid="stDialog"] > div {background: var(--card) !important;}
+[data-testid="stDialog"] [role="dialog"] * {color: var(--text) !important;}
