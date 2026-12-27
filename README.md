@@ -51,7 +51,18 @@ stays easy to inspect.
 
 ## Evaluation
 A hand-verified golden set of 60 questions, split into 40 dev and 20 test.
-All choices were made on dev. Test results are not yet reported.
+All choices were made on dev.
+
+### Final test results (20 questions)
+| Metric | Test score |
+|---|---|
+| Text answers complete | 9/9 |
+| Numeric accuracy | 7/7 |
+| Unsupported refused | 4/4 |
+| Median text latency | 2.52 s |
+
+The test set was run once, after all choices were fixed. It is small: with 9 text
+questions, a perfect score does not mean the system never misses facts.
 
 ### Retrieval (dev, 17 text questions)
 | Method | recall@5 | recall@10 | MRR@5 |

@@ -230,7 +230,8 @@ with score_tab:
     ]
     cards = "".join(f'<div class="stat"><small>{k}</small><b>{v}</b></div>' for k, v in stats)
     st.markdown(f'<div class="stats">{cards}</div>', unsafe_allow_html=True)
-    st.caption("Measured on the development set, which was also used to make choices.")
+    st.caption("Dev set, used to make choices. Test set, run once: 9 of 9 text, "
+        "7 of 7 numbers, 4 of 4 refused.")
     st.markdown("**Which search method finds the right passage?** (17 text questions)")
     st.markdown(
         table(

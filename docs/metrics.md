@@ -66,3 +66,15 @@ Kept hybrid-1200: hybrid-1800 gains only one question, below the two-question th
 | Median latency (text) | 3.10 s | 4.19 s |
 
 Chose 10 passages. Chosen on dev, so test results may be lower.
+
+## Final test results
+
+| Metric | Test score |
+|---|---|
+| Text answers complete | 9/9 |
+| Numeric accuracy | 7/7 |
+| Unsupported refused | 4/4 |
+| Median text latency | 2.52 s |
+
+The test set was run once, after all choices were fixed. It is small: with 9 text
+questions, a perfect score does not mean the system never misses facts.
