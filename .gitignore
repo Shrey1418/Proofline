@@ -1,4 +1,13 @@
-data/
+data/*
+!data/processed/
+data/processed/*
+!data/processed/chunks.jsonl
+!data/index/
+data/index/*
+!data/index/vectors.npy
+!data/raw/
+data/raw/*
+!data/raw/facts/
 .env
 __pycache__/
 *.egg-info/
