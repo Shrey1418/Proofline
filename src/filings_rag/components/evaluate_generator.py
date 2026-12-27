@@ -13,7 +13,8 @@ from filings_rag.components.generator import MODEL, ask, resources
 
 TOP_K = int(os.getenv("TOP_K", "10"))
 SUFFIX = "" if TOP_K == 5 else f"_k{TOP_K}"
-RESULTS = Path(f"evals/results/generator_dev{SUFFIX}.jsonl")
+SPLIT = os.getenv("SPLIT", "dev")
+RESULTS = Path(f"evals/results/generator_{SPLIT}{SUFFIX}.jsonl")
 
 
 def auto_score(row, answer):
@@ -45,7 +46,7 @@ def save_records(records):
 
 def run():
     with GOLDEN.open(encoding="utf-8-sig", newline="") as file:
-        rows = [row for row in csv.DictReader(file) if row["split"] == "dev"]
+        rows = [row for row in csv.DictReader(file) if row["split"] == SPLIT]
     records = load_records()
     done = {record["id"] for record in records}
     texts = {chunk["id"]: chunk["text"] for chunk in resources()[0]}
